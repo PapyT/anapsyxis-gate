@@ -1,0 +1,32 @@
+{
+  "name": "anapsyxis-retreat-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "check:database": "node checks/database.mjs",
+    "check:browser": "node checks/browser.mjs",
+    "format": "prettier --write src checks vite.config.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.121.0",
+    "jsqr": "1.4.0",
+    "qrcode": "1.5.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "@playwright/test": "1.66.1",
+    "@types/qrcode": "1.5.6",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "prettier": "3.8.3",
+    "typescript": "5.9.3",
+    "vite": "8.4.5",
+    "vite-plugin-pwa": "2.0.0"
+  }
+}
